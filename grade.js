@@ -2,16 +2,16 @@
 const score  = 45;
 let Grade;
 
-if(score>=100){
+if(score >= 91){
     Grade = "A";
 }
-else if(score>=73){
+else if(score >= 81){
     Grade = "B";
 }   
-else if(score>=60){
+else if(score >= 71){
     Grade = "C";
 }
-else if(score>=51){
+else if(score >= 61){
     Grade = "D";
 }
 else{
@@ -19,7 +19,7 @@ else{
 }
 
 
-result =  score >= 50 ? "ჩააბარეთ" :" ვერ ჩააბარეთ";
+const result =  score >= 51 ? "ჩააბარეთ" :" ვერ ჩააბარეთ";
 console.log("ქულა:" + score);
 console.log("შეფასება:" + Grade);
 console.log("შედეგი:" + result);
